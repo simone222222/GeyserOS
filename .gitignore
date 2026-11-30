@@ -1,6 +1,13 @@
 # Prerequisites
 *.d
 
+# Build directories & OS images
+build/
+isodir/
+*.iso
+*.bin
+*.img
+
 # Object files
 *.o
 *.ko
