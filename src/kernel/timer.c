@@ -1,4 +1,5 @@
 #include <timer.h>
+#include <stdbool.h>
 #include <idt.h>
 #include <io.h>
 
